@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MiniQ Ops Team Library</title>
+    <link rel="icon" href="data:," />
+    <style>
+      :root {
+        --canvas: #f7f6f3;
+        --surface: #ffffff;
+        --stroke: #d5d1cd;
+        --text: #1a1918;
+        --subtext: #58524d;
+        --accent: #1e4d8c;
+        --accent-soft: #eef2fb;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: linear-gradient(180deg, #f7f6f3 0%, #efede8 100%);
+        color: var(--text);
+        font-family: "Helvetica Neue", "Hiragino Sans", "Yu Gothic", sans-serif;
+      }
+
+      .shell {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 40px 24px 64px;
+      }
+
+      .hero {
+        background: var(--surface);
+        border: 1px solid var(--stroke);
+        border-radius: 16px;
+        padding: 28px;
+        margin-bottom: 24px;
+      }
+
+      .eyebrow {
+        display: inline-block;
+        padding: 5px 10px;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        border-radius: 999px;
+        background: var(--accent-soft);
+        color: var(--accent);
+      }
+
+      h1 {
+        margin: 14px 0 10px;
+        font-size: clamp(32px, 5vw, 46px);
+        line-height: 1.05;
+      }
+
+      p {
+        margin: 0;
+        color: var(--subtext);
+        line-height: 1.7;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 20px;
+      }
+
+      .button {
+        display: inline-block;
+        text-decoration: none;
+        padding: 12px 16px;
+        border-radius: 10px;
+        font-weight: 700;
+      }
+
+      .button-primary {
+        background: var(--accent);
+        color: #fff;
+      }
+
+      .button-secondary {
+        background: var(--surface);
+        color: var(--text);
+        border: 1px solid var(--stroke);
+      }
+
+      .grid {
+        display: grid;
+        gap: 16px;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--stroke);
+        border-radius: 14px;
+        padding: 20px;
+      }
+
+      .label {
+        margin-bottom: 8px;
+        font-size: 11px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--subtext);
+        font-weight: 700;
+      }
+
+      .title {
+        margin-bottom: 8px;
+        font-size: 20px;
+        font-weight: 800;
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 18px;
+        color: var(--subtext);
+        line-height: 1.7;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 14px;
+      }
+
+      th,
+      td {
+        padding: 14px 12px;
+        border-bottom: 1px solid var(--stroke);
+        text-align: left;
+        vertical-align: top;
+      }
+
+      th {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--subtext);
+      }
+
+      .table-wrap {
+        overflow-x: auto;
+      }
+
+      .link {
+        color: var(--accent);
+        font-weight: 700;
+      }
+
+      @media (max-width: 640px) {
+        .shell {
+          padding: 24px 16px 48px;
+        }
+
+        .hero,
+        .card {
+          padding: 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div class="eyebrow">MiniQ Ops Team Library</div>
+        <h1>knowledge_vol0 の共有ファイル置き場</h1>
+        <p>
+          このフォルダは、MiniQ Ops チーム向けの資料・ルール・前提条件をまとめて置くための共有ライブラリです。
+          まずは Miki Report の PDF を配置し、今後は運用ルールや設計基準書をここへ追加していく想定です。
+        </p>
+        <div class="actions">
+          <a class="button button-primary" href="../">Knowledge Vol.0 トップへ戻る</a>
+          <a
+            class="button button-secondary"
+            href="./MiniQOps-CRM_Physiological_assumptions_environmental_conditions_affecting_field_users_aged40over.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Miki Report PDF を開く
+          </a>
+        </div>
+      </section>
+
+      <section class="card" style="margin-bottom: 16px;">
+        <div class="label">Published Files</div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ファイル</th>
+                <th>用途</th>
+                <th>公開リンク</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>MiniQOps-CRM_Physiological_assumptions_environmental_conditions_affecting_field_users_aged40over.pdf</td>
+                <td>40代以上の現場ユーザーを前提にした色彩設計の根拠資料</td>
+                <td>
+                  <a
+                    class="link"
+                    href="./MiniQOps-CRM_Physiological_assumptions_environmental_conditions_affecting_field_users_aged40over.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    PDF を表示
+                  </a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <div class="label">Recommended Structure</div>
+          <div class="title">今後追加すると良い資料</div>
+          <ul>
+            <li>運用ルール</li>
+            <li>UI ガイドライン</li>
+            <li>アクセシビリティ基準</li>
+            <li>承認済みテンプレート</li>
+            <li>更新履歴メモ</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="label">Naming Guide</div>
+          <div class="title">ファイル名のおすすめ</div>
+          <ul>
+            <li><code>rule_team-topic_v1.pdf</code></li>
+            <li><code>policy_topic_2026-03-13.pdf</code></li>
+            <li><code>guide_component-name_v2.pdf</code></li>
+            <li><code>template_process-name_v1.docx</code></li>
+          </ul>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MiniQ Ops Knowledge Vol.0</title>
+    <link rel="icon" href="data:," />
+    <meta
+      name="description"
+      content="MiniQ Ops チーム向けの色彩設計ナレッジと関連資料をまとめた共有ページです。"
+    />
+    <style>
+      :root {
+        color-scheme: light;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+        background: #f7f6f3;
+      }
+
+      body {
+        font-family: "Helvetica Neue", "Hiragino Sans", "Yu Gothic", sans-serif;
+      }
+
+      a {
+        color: inherit;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>このページを表示するには JavaScript を有効にしてください。</noscript>
+
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.production.min.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"
+    ></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script type="text/babel" data-presets="react" src="./app.jsx"></script>
+  </body>
+</html>
